@@ -34,7 +34,7 @@ Performed integration and end-to-end testing across master and transaction flows
 
 Performance testing using JMeter
 
-Security testing using OWASP ZAP and Burp Suite
+Security testing using OWASP ZAP.
 
 Database validations using MySQL 
 
