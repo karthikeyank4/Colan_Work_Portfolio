@@ -1,114 +1,86 @@
-# AWAL Plastics ERP – Quality Engineering Portfolio
+# Colan Infotech | Greenfield ERP Quality Engineering & AI-Driven QA Portfolio
 
-## Project Overview
+![Role](https://img.shields.io/badge/Role-QA%20Lead%20%7C%20Scrum%20Master-blue?style=for-the-badge)
+![Tenure](https://img.shields.io/badge/Tenure-Mar%202025%20%E2%80%93%20Feb%202026-555555?style=for-the-badge)
+![Domain](https://img.shields.io/badge/Domain-Enterprise%20Resource%20Planning%20(ERP)-0A66C2?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-Playwright%20%7C%20Python%20%7C%20Rest%20Assured-2EA44F?style=for-the-badge)
+![Award](https://img.shields.io/badge/Recognition-Best%20Performer%20Award%20(Q2)-FF6F00?style=for-the-badge)
 
-**Organization:** Colan Infotech  
-**Client:** AWAL Plastics, Bahrain  
-**Domain:** Enterprise Resource Planning (ERP)  
-**Role:** QA Lead  
-**Team Size:** 3 QA Engineers  
-**Modules:** 12+  
-**Methodology:** Agile–Scrum
+> **Executive Summary:** **QA Lead & Project-Level Scrum Master** at **Colan Infotech (Chennai)** for the **AWAL Plastics, Bahrain** Greenfield ERP implementation. Led a **3-member QA team** across **12+ interconnected business modules**, owning end-to-end QA strategy, UI/API automation, non-functional testing (performance, security, database, cloud), and **AI-assisted Quality Engineering**—earning the **Best Performer Award (Quarter 2)** for delivery excellence.
 
-I led end-to-end Quality Assurance for a Greenfield ERP implementation covering 12+ business modules. My responsibilities spanned QA strategy, test planning, functional and non-functional testing, automation, API validation, defect management, release validation, and AI-assisted quality engineering.
+---
 
-The project involved validating complex master and transactional workflows, UI/UX implementation, backend APIs, integrations, database integrity, performance, security, and cloud environments.
+## Key Impact & Metrics at a Glance
 
-## Key Contributions
+| Metric | Outcome |
+| :--- | :--- |
+| **Role & Leadership** | **QA Lead & Scrum Master** leading a **3-member QA team** across **12+ ERP modules** |
+| **Functional Test Cases** | **2,000+ test cases** covering master data, transactional workflows, and integrations |
+| **UI/UX & Figma Validation** | **2,000+ Figma UI screens** validated against functional requirements and design specs |
+| **UI Automation Coverage** | **350+ automated UI tests** built using **Python, Playwright & Pytest** |
+| **API Testing & Automation** | **600+ APIs** validated using **Postman & Rest Assured (Java)** |
+| **Defect Discovery** | **2,000+ frontend defects** & **300+ backend/API defects** tracked to closure in Jira |
+| **Recognition** | **Best Performer Award – Quarter 2** for ownership, quality, and delivery excellence |
 
-- Led QA activities across **12+ ERP modules**, owning test planning, execution, defect lifecycle, regression, and release validation.
-- Led a **3-member QA team** and coordinated QA activities within an Agile–Scrum delivery model.
-- Designed and executed **2,000+ functional test cases** covering business workflows, integrations, master data, and transactional processes.
-- Validated **2,000+ Figma UI screens** against functional requirements and UI/UX specifications.
-- Identified and managed **2,000+ frontend defects** and **300+ backend/API defects** using Jira.
-- Performed integration and end-to-end validation across interconnected ERP workflows.
+---
 
-## Test Automation
+## Domain & Project Scope
 
-- Designed and developed UI automation using **Python, Playwright, and Pytest**.
-- Automated **350+ UI test cases** covering critical ERP workflows.
-- Developed API automation using **Java and Rest Assured**.
-- Validated **600+ APIs** using Postman and Rest Assured.
-- Used **Katalon Studio** to support regression automation and accelerate repetitive validation activities.
-- Established automation coverage for critical master and transactional workflows.
+* **Client & Location:** AWAL Plastics, Bahrain (delivered from Colan Infotech, Chennai)
+* **Domain:** Enterprise Resource Planning (ERP) — Greenfield Implementation
+* **Scope:** **12+ business modules** involving complex master data, transactional workflows, cross-module integrations, UI/UX parity, backend APIs, database integrity, performance, security, and AWS cloud readiness.
+* **Methodology:** Agile–Scrum (Sprint planning, requirement clarification, execution, and release sign-off).
 
-## Non-Functional and Data Quality
+---
 
-- Performed performance and load testing using **Apache JMeter**.
-- Conducted security testing using **OWASP ZAP**.
-- Performed database validation using **PostgreSQL**.
-- Validated data integrity across application, API, and database layers.
-- Performed AWS environment validation as part of application testing and release readiness.
+## QA Strategy & Testing Methodologies
 
-## AI-Driven Quality Engineering
+* **End-to-End ERP Lifecycle Validation:** Owned QA strategy from requirements analysis and Figma UI verification through integration, regression, and production release validation.
+* **Dual-Layer Test Automation:**
+  * **UI Automation:** Engineered scalable frameworks using **Python, Playwright, and Pytest** to automate **350+ critical master and transactional workflows**, supported by **Katalon Studio** for repetitive regression checks.
+  * **API Automation:** Validated **600+ backend endpoints** using **Java + Rest Assured** and **Postman**, ensuring data consistency across interconnected ERP modules.
+* **Non-Functional & Data Quality Engineering:**
+  * **Performance:** Executed load and stress testing using **Apache JMeter**.
+  * **Security:** Conducted vulnerability and security testing using **OWASP ZAP**.
+  * **Database & Cloud:** Verified end-to-end data integrity across application, API, and **PostgreSQL** layers alongside **AWS** environment validation.
+* **AI-Driven Quality Engineering:** Leveraged Generative AI and LLMs for requirement-based test scenario generation, test case refinement, defect analysis/reporting, and **MCP-based workflows** to accelerate UI automation efficiency.
 
-Applied Generative AI and LLM-based approaches to improve QA productivity and reduce repetitive manual effort.
+---
 
-Key areas of application included:
+## Technical Skill Set & Tooling
 
-- AI-assisted test case generation and refinement.
-- Test scenario generation from requirements and business workflows.
-- AI-assisted defect analysis and bug reporting.
-- Exploring **MCP-based workflows** to improve UI automation efficiency.
-- Applying Generative AI to support test planning and quality engineering activities.
+### Automation & Programming
+* **UI Automation:** Python, Playwright, Pytest, Java, Selenium, Katalon Studio
+* **API Testing:** Rest Assured (Java), Postman
 
-## Leadership and Ownership
+### Non-Functional, Data & Cloud
+* **Performance Testing:** Apache JMeter
+* **Security Testing:** OWASP ZAP
+* **Database & Cloud:** PostgreSQL (SQL Data Validation), AWS
 
-- Owned QA strategy from requirements analysis through release validation.
-- Coordinated with SMEs, developers, product stakeholders, and cross-functional teams.
-- Supported sprint planning, requirement clarification, test planning, execution, and release activities.
-- Acted as a Scrum Master for project-level coordination and sprint activities.
-- Mentored and guided a 3-member QA team.
-- Focused on identifying quality risks early and improving overall release stability.
+### AI-Assisted Quality Engineering
+* **AI Stack:** Generative AI, LLMs, AI-Assisted Test Design & Defect Analysis, **MCP (Model Context Protocol)**
 
-## Recognition
+### Leadership & Collaboration
+* **Delivery & Governance:** Jira, Figma, Agile–Scrum, Sprint Coordination, Test Strategy, Defect Lifecycle Management, Team Mentoring
 
-**Best Performer Award – Quarter 2**
+---
 
-Recognized for contribution, ownership, and delivery excellence during the project period.
+## Highlighted Achievements & Engineering Impact
 
-## Technology Stack
+* **Best Performer Award (Quarter 2):** Recognized for ownership, leadership, and delivery excellence across the Greenfield ERP rollout.
+* **QA Leadership & Agile Coordination:** Mentored a **3-member QA team**, acted as a **Scrum Master** for project-level sprint coordination, and collaborated closely with SMEs, developers, and product stakeholders to mitigate quality risks early.
+* **Shift to Modern Quality Engineering:** Built a holistic quality pipeline combining:  
+  `Functional Testing → Automation → API Testing → Performance Testing → Security Testing → Database Validation → AI-Assisted QA`
+* **High-Impact Defect Discovery:** Uncovered and managed **2,300+ total defects** (2,000+ frontend, 300+ backend/API) before release, directly stabilizing critical ERP modules.
 
-**Test Automation:**  
-Python, Playwright, Pytest, Java, Selenium, Rest Assured, Katalon Studio
+---
 
-**API Testing:**  
-Postman, Rest Assured
+## Portfolio & Confidentiality
 
-**Performance Testing:**  
-Apache JMeter
+* **Other Portfolios:** Check out my pinned repositories for **Persistent Systems** and **Qualitrix Technologies**.
+* **Open to:** QA Lead | QA Automation Lead | SDET | AI Testing & Quality Engineering Roles
+* **Confidentiality Note:** This portfolio summarizes professional responsibilities, methodologies, and metrics without exposing proprietary source code, confidential business data, credentials, or internal project assets.
 
-**Security Testing:**  
-OWASP ZAP
-
-**Database:**  
-PostgreSQL
-
-**Cloud & DevOps:**  
-AWS
-
-**AI & Quality Engineering:**  
-Generative AI, LLMs, AI-assisted Testing, MCP
-
-**Project & Collaboration:**  
-Jira, Figma, Agile–Scrum
-
-## Engineering Impact
-
-My contribution to the project focused on building a quality engineering approach rather than limiting QA to manual validation.
-
-The QA process combined:
-
-**Functional Testing → Automation → API Testing → Performance Testing → Security Testing → Database Validation → AI-assisted QA**
-
-This approach helped establish broader test coverage across the ERP application while improving automation capabilities and supporting stable releases.
-
-## Professional Focus
-
-This project represents my transition from traditional software testing toward modern **Quality Engineering and AI-driven Testing**, combining automation engineering, API testing, non-functional testing, cloud validation, and Generative AI-assisted QA practices.
-
-My current professional focus is on building scalable automation frameworks and intelligent QA workflows using **Python, Playwright, AI Agents, LLMs, MCP, and modern DevOps practices**.
-
-## Disclaimer
-
-This repository is a professional portfolio representation of my responsibilities, technical contributions, and learnings from the project. It does not contain proprietary source code, confidential business information, customer data, credentials, or internal project assets.
+---
+*Maintained by Karthikeyan K — QA Lead | QA Automation & AI Testing Engineer*
